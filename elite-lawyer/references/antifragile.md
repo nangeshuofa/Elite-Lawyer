@@ -21,7 +21,7 @@
 | 日期 | 问题 | 修复 | 沉淀 |
 |---|---|---|---|
 | 2026-12-19 | 公开版发布（V7.7.0）时 frontmatter 缺 SkillHub 字段，发布 400 两次（缺name/description；LICENSE 与 .gitkeep 平台不收） | 补齐 frontmatter + 移除平台不收文件 | 发布前 dry-run 预检+平台文件类型白名单核对 |
-| 2026-12-19 | 本机 pkulaw 外部源积分耗尽（900001），楠哥令「取消北大法宝」 | config.json pkulaw.enabled=false，路由直接降级本地 L4 | 外部源停用即降级，不阻塞工作流 |
+| 2026-12-19 | pkulaw 外部源积分耗尽（900001），用户决策「停用北大法宝」 | config.json pkulaw.enabled=false，路由直接降级本地 L4 | 外部源停用即降级，不阻塞工作流 |
 
 ## 四、压力测试清单（发布前必过）
 
